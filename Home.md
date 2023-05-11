@@ -1,1 +1,1 @@
-Welcome to the Bookline wiki!
+Bienvenido a la Wiki de Bookline¡
